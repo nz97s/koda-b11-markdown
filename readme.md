@@ -26,3 +26,5 @@ Bootkamp oleh KODA ACADEMY
 
 
 ![KODA ACADEMY](https://msbu.co.id/hs-fs/hubfs/Logo/Koda.png?width=723&height=258&name=Koda.png)
+
+>"Today is the only day. Yesterday is gone." — John Wooden
