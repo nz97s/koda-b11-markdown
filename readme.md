@@ -1,30 +1,25 @@
-# BOOTCAMP KODA WEEK 1 DAY 2
+![img](SA.jpeg)
 
-Materi hari ini tentang ***Markdown***
-dimana Markdown mempunyai *Syntax* sebagai berikut :
-1. Heading (#)
-2. Bold (***)
-3. Italic(*)
----
-- Blockqoute (>)
-- Oredered List
-- Unoredered List
+# Pentingnya Kesehatan Mental di Dunia Kerja dan Cara Mengelolanya
 
-`block code tanpa tanda copy`
+***Oleh: Kusariani Adinda***
 
-```
-block code dengan tanda copy
-```
+## Efek Kesehatan Mental di Dunia Kerja
+Belakangan ini isu kesehatan mental sering diperbincangkan oleh banyak kalangan, salah satunya di dunia kerja. Di lingkungan kerja sendiri, kesehatan mental yang stabil dan terjaga akan membuat para karyawan lebih bahagia dan produktif dalam bekerja. Hal ini didorong oleh perusahaan serta para atasan yang suportif dan apresiatif, sehingga para karyawan menjadi lebih semangat dalam mencapai target perusahaan serta menimbun ilmu dari pekerjaan yang dilakukan. 
 
-``` py
-print("block code yang di gunakan dengan format bahasa terntentu")
-```
+### Menurut Para Ahli
 
-link untuk belajar bahasa pemprograman [W3School](https://www.w3schools.com)
+Menurut Celestinus Eigya Munthe selaku Direktur Kesehatan Jiwa dan NAPZA Kementerian Kesehatan, terjadi peningkatan gangguan kesehatan mental saat pandemi terjadi di tahun 2020, seperti 6,8% meningkatnya penderita gangguan kecemasan dan 8,5% mengalami depresi. Kemudian, Kementerian Kesehatan RI juga mencatat bahwa lebih dari 1.000 orang melakukan percobaan bunuh diri. Munculnya gangguan kesehatan jiwa ini berawal dari burnout yang berkepanjangan.
 
-Bootcamp oleh KODA ACADEMY
+`Tanda-tanda pekerja mengalami gangguan kesehatan mental`
 
+1. Rendahnya produktivitas dan motivasi untuk bekerja.
+2. Mood karyawan mudah sekali berubah, seperti mudah nervous, mudah tersinggung, banyak diam.
+3. Absen dalam beberapa hari. Bisa dengan alasan sakit, akan tetapi karyawan sedang butuh istirahat dan menghindari berbagai hal yang dapat menyerang mentalnya di kantor. 
 
-![KODA ACADEMY](https://msbu.co.id/hs-fs/hubfs/Logo/Koda.png?width=723&height=258&name=Koda.png)
+>Cara mengelola kesehatan mental yang terganggu dari diri sendiri
 
->"Today is the only day. Yesterday is gone." — John Wooden
+- Membiasakan diri untuk hidup work life balance, yaitu menjalani kehidupan personal dan pekerjaan dengan seimbang.
+- Olahraga untuk membangun kesehatan fisik dan memperbaiki mood, minimal 3 kali dalam seminggu. Cobalah untuk tersenyum saat dan setelah olahraga, ya!
+
+[SUMBER ARTIKEL](https://blog.skillacademy.com/pentingnya-kesehatan-mental)
