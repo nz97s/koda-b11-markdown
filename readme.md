@@ -22,7 +22,7 @@ print("block code yang di gunakan dengan format bahasa terntentu")
 
 link untuk belajar bahasa pemprograman [W3School](https://www.w3schools.com)
 
-Bootkamp oleh KODA ACADEMY
+Bootcamp oleh KODA ACADEMY
 
 
 ![KODA ACADEMY](https://msbu.co.id/hs-fs/hubfs/Logo/Koda.png?width=723&height=258&name=Koda.png)
