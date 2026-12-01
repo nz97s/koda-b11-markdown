@@ -26,4 +26,11 @@ Menurut Celestinus Eigya Munthe selaku Direktur Kesehatan Jiwa dan NAPZA Kemente
 - Membiasakan diri untuk hidup work life balance, yaitu menjalani kehidupan personal dan pekerjaan dengan seimbang.
 - Olahraga untuk membangun kesehatan fisik dan memperbaiki mood, minimal 3 kali dalam seminggu. Cobalah untuk tersenyum saat dan setelah olahraga, ya!
 
+<<<-------------------------------->>>
+
+|  CIRI MENGALAMI GANGGUAN MENTAL    | CARA MENGATASI NYA |
+| ---------------------------------- | ------------------ |
+| Rendahnya produktivitas            | Membiasakan diri untuk    hidup work life balance      |
+| Mood karyawan mudah sekali berubah |     Olahraga untuk membangun kesehatan fisik dan memperbaiki mood,    |
+
 [SUMBER ARTIKEL](https://blog.skillacademy.com/pentingnya-kesehatan-mental)
